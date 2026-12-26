@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- TROCAR POR CLIENTE: título e descrição (SEO local) -->
+  <title>O Pastelão | Pastéis, lanches e tapiocas em Ouro Preto do Oeste - RO</title>
+  <meta name="description" content="Cardápio do O Pastelão em Ouro Preto do Oeste - RO: pastéis, lanches, tapiocas, sucos e bebidas. Peça pelo WhatsApp com entrega ou retirada.">
+  <!-- AMOSTRA: manter o noindex. SITE REAL: apagar a linha abaixo -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#E2231A">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="O Pastelão">
+  <meta property="og:description" content="Cardápio e pedido pelo WhatsApp em Ouro Preto do Oeste - RO">
+  <meta property="og:image" content="img/logo.webp">
+  <link rel="icon" href="img/icone-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <!-- Fonte dos títulos (pode trocar por cliente) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="dados.js"></script>
+</head>
+<body>
+  <div id="faixa-demo" class="faixa-demo" hidden>Site de demonstração</div>
+
+  <header class="topo">
+    <div class="topo-conteudo">
+      <img class="topo-logo" id="logo" src="" alt="" width="132" height="132">
+      <h1 class="topo-nome" id="nome"></h1>
+      <p class="topo-slogan" id="slogan"></p>
+      <p class="selo" id="selo" aria-live="polite"></p>
+      <div class="topo-botoes">
+        <a class="botao botao-principal" href="#cardapio">Fazer pedido</a>
+        <a class="botao botao-claro" id="como-chegar" href="#" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="abas" id="abas" aria-label="Categorias do cardápio"></nav>
+
+  <main>
+    <section class="secao" id="destaques-secao" hidden>
+      <h2 class="titulo-secao" id="destaques-titulo"></h2>
+      <div class="destaques" id="destaques"></div>
+    </section>
+
+    <section class="secao" id="cardapio" aria-label="Cardápio"></section>
+
+    <section class="secao info" id="informacoes">
+      <div class="info-bloco">
+        <h2 class="titulo-secao">Como pedir</h2>
+        <ol class="passos">
+          <li><strong>Escolha</strong> os itens e toque em <em>Adicionar</em>.</li>
+          <li><strong>Abra o carrinho</strong> e preencha nome, entrega e pagamento.</li>
+          <li><strong>Toque em Enviar pelo WhatsApp</strong>. O pedido chega pronto pra gente.</li>
+        </ol>
+      </div>
+      <div class="info-bloco">
+        <h2 class="titulo-secao">Entrega e taxa</h2>
+        <p id="info-entrega"></p>
+      </div>
+      <div class="info-bloco">
+        <h2 class="titulo-secao">Pagamento</h2>
+        <ul class="etiquetas" id="info-pagamento"></ul>
+      </div>
+      <div class="info-bloco">
+        <h2 class="titulo-secao">Horário</h2>
+        <table class="horario"><tbody id="info-horario"></tbody></table>
+      </div>
+      <div class="info-bloco">
+        <h2 class="titulo-secao">Onde estamos</h2>
+        <p id="info-endereco"></p>
+        <div class="contatos" id="contatos"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p id="rodape-texto"></p>
+  </footer>
+
+  <a class="whats-flutuante" id="whats-flutuante" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4a10.4 10.4 0 0 1-1.7-5.7C5.1 10 10 5.3 16 5.3S26.9 10 26.9 15.8 22 26.4 16 26.4zm6-7.8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2l-1 1.3c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6.4-.6v-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.9 1.1 3.5.9 4.1.8.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg>
+  </a>
+
+  <button class="barra-carrinho" id="barra-carrinho" type="button" hidden>
+    <span class="barra-qtd" id="barra-qtd">0</span>
+    <span>Ver pedido</span>
+    <span class="barra-total" id="barra-total">R$ 0,00</span>
+  </button>
+
+  <!-- Janela do item (tamanho, adicionais, o que tirar) -->
+  <dialog class="janela" id="janela-item" aria-labelledby="item-nome">
+    <form method="dialog" class="janela-conteudo" id="form-item">
+      <div class="janela-topo">
+        <h2 id="item-nome"></h2>
+        <button class="fechar" type="button" data-fechar aria-label="Fechar">×</button>
+      </div>
+      <p class="item-descricao" id="item-descricao"></p>
+      <div id="item-opcoes"></div>
+      <label class="campo">
+        <span>Alguma observação?</span>
+        <input type="text" id="item-obs" maxlength="120" placeholder="Ex.: bem passado">
+      </label>
+      <div class="janela-rodape">
+        <div class="contador" aria-label="Quantidade">
+          <button type="button" id="item-menos" aria-label="Diminuir">−</button>
+          <output id="item-qtd">1</output>
+          <button type="button" id="item-mais" aria-label="Aumentar">+</button>
+        </div>
+        <button class="botao botao-principal botao-largo" type="submit" id="item-confirmar">Adicionar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Carrinho -->
+  <dialog class="janela" id="janela-carrinho" aria-labelledby="carrinho-titulo">
+    <form class="janela-conteudo" id="form-pedido" novalidate>
+      <div class="janela-topo">
+        <h2 id="carrinho-titulo">Seu pedido</h2>
+        <button class="fechar" type="button" data-fechar aria-label="Fechar">×</button>
+      </div>
+      <p class="aviso-fechado" id="aviso-fechado" hidden></p>
+      <ul class="carrinho-lista" id="carrinho-lista"></ul>
+
+      <fieldset class="campo">
+        <legend>Como você quer receber?</legend>
+        <div class="escolhas" id="escolha-entrega">
+          <label><input type="radio" name="modo" value="entrega" checked> <span>Entrega</span></label>
+          <label><input type="radio" name="modo" value="retirada"> <span>Retirar no local</span></label>
+        </div>
+      </fieldset>
+
+      <label class="campo">
+        <span>Seu nome</span>
+        <input type="text" name="nome" id="campo-nome" autocomplete="given-name" maxlength="60" required>
+      </label>
+
+      <div id="campos-endereco">
+        <label class="campo">
+          <span>Endereço (rua e número)</span>
+          <input type="text" name="endereco" id="campo-endereco" autocomplete="street-address" maxlength="120" required>
+        </label>
+        <label class="campo">
+          <span>Bairro e ponto de referência</span>
+          <input type="text" name="referencia" maxlength="120">
+        </label>
+      </div>
+
+      <fieldset class="campo">
+        <legend>Forma de pagamento</legend>
+        <div class="escolhas" id="escolha-pagamento"></div>
+      </fieldset>
+
+      <label class="campo" id="campo-troco" hidden>
+        <span>Troco para quanto? (deixe vazio se não precisar)</span>
+        <input type="text" name="troco" inputmode="decimal" maxlength="10" placeholder="Ex.: 50">
+      </label>
+
+      <label class="campo">
+        <span>Observação do pedido</span>
+        <textarea name="obs" rows="2" maxlength="200" placeholder="Ex.: sem cebola, tocar a campainha"></textarea>
+      </label>
+
+      <dl class="resumo">
+        <div><dt>Subtotal</dt><dd id="resumo-subtotal"></dd></div>
+        <div id="linha-taxa"><dt>Taxa de entrega</dt><dd id="resumo-taxa"></dd></div>
+        <div class="resumo-total"><dt>Total</dt><dd id="resumo-total"></dd></div>
+      </dl>
+      <p class="erro" id="erro-pedido" role="alert" hidden></p>
+      <button class="botao botao-whats botao-largo" type="submit" id="enviar-pedido">Enviar pedido pelo WhatsApp</button>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
