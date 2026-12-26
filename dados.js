@@ -67,17 +67,18 @@ const DADOS = {
      mesmo se alguém abrir o site de outro estado. */
   fuso: "America/Porto_Velho",
 
-  /* [CONFIRMAR] Horário provisório! Não veio nas fotos.
+  /* Horário informado em 2026-12-26: 16h às 23h.
+     [CONFIRMAR] se abre todos os dias ou se fecha em algum dia.
      0 = domingo, 1 = segunda ... 6 = sábado. [] = fechado.
      Pode ter mais de um turno: [["08:00","13:00"],["17:00","23:00"]] */
   horario: {
-    0: [["16:00", "22:00"]],
-    1: [["08:00", "22:00"]],
-    2: [["08:00", "22:00"]],
-    3: [["08:00", "22:00"]],
-    4: [["08:00", "22:00"]],
-    5: [["08:00", "22:00"]],
-    6: [["08:00", "22:00"]],
+    0: [["16:00", "23:00"]],
+    1: [["16:00", "23:00"]],
+    2: [["16:00", "23:00"]],
+    3: [["16:00", "23:00"]],
+    4: [["16:00", "23:00"]],
+    5: [["16:00", "23:00"]],
+    6: [["16:00", "23:00"]],
   },
 
   entrega: {
